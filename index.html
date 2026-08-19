@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Sintaxware, sneakers que acompanham o seu ritmo." />
+    <title>Sintaxware | Move your way</title>
+    <link rel="icon" type="image/svg+xml" href="favicon/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="css/base/base.css" />
+    <link rel="stylesheet" href="css/layout/layout.css" />
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+    <div class="page-shell">
+        <header class="site-header" id="menu">
+            <a class="logo" href="#inicio" aria-label="Sintaxwear - página inicial">sintax<span>wear</span></a>
+            <nav class="main-nav" aria-label="Navegação principal">
+                <a href="#masculino">Masculino</a><a href="#feminino">Feminino</a><a href="#outlet">Outlet</a>
+                <a href="#lojas">Nossas lojas</a><a href="#sobre">Sobre</a>
+            </nav>
+            <div class="header-actions" aria-label="Ações da conta">
+                <a href="#busca" aria-label="Buscar"><img src="icons/search.svg" alt="" /></a>
+                <a href="#conta" aria-label="Minha conta"><img src="icons/user.svg" alt="" /></a>
+                <a href="#sacola" aria-label="Sacola"><img src="icons/bag.svg" alt="" /></a>
+            </div>
+        </header>
+
+        <main id="inicio">
+            <section class="hero" aria-label="Campanha Sintaxwear">
+                <div class="hero-image"></div>
+                <div class="hero-copy">
+                    <p>Kraken One</p><strong>Transforme qualquer passo<br />em presença.</strong>
+                    <div><a href="#destaque">Ver modelos</a><a href="#grid">Comprar</a></div>
+                </div>
+            </section>
+
+            <section class="category-grid" id="destaque" aria-label="Categorias">
+                <a class="category-card category-casual" href="#grid"><span>Casual</span></a>
+                <a class="category-card category-esporte" href="#grid"><span>Esporte</span></a>
+                <a class="category-card category-moderno" href="#grid"><span>Moderno</span></a>
+                <a class="category-card category-futurista" href="#grid"><span>Futurista</span></a>
+            </section>
+
+            <section class="catalog-grid" id="grid" aria-label="Produtos em destaque">
+                <article class="catalog-card catalog-featured">
+                    <div class="catalog-photo photo-man"></div>
+                    <div class="catalog-caption"><strong>Kraken One</strong><span>Estilo urbano com atitude</span>
+                        <div><a href="#grid">Feminino</a><a href="#grid">Masculino</a></div>
+                    </div>
+                </article>
+                <article class="catalog-card catalog-wide">
+                    <div class="catalog-photo photo-purple"></div>
+                </article>
+                <article class="catalog-card catalog-tall">
+                    <div class="catalog-photo photo-woman"></div>
+                </article>
+                <article class="catalog-card catalog-small">
+                    <div class="catalog-photo photo-pink"></div>
+                </article>
+                <article class="catalog-card catalog-medium">
+                    <div class="catalog-photo photo-blue"></div>
+                </article>
+                <article class="catalog-card catalog-small catalog-last">
+                    <div class="catalog-photo photo-grey"></div>
+                </article>
+            </section>
+        </main>
+
+        <footer class="site-footer" id="rodape">
+            <div class="footer-newsletter"><span>Encontre seu próximo par.</span>
+                <form><label class="sr-only" for="email">Seu melhor e-mail</label><input id="email" type="email"
+                        placeholder="Seu melhor e-mail" /></form>
+                <p>Redes sociais</p>
+                <div class="socials"><a href="#rodape">◎</a><a href="#rodape">◉</a><a href="#rodape">◌</a></div>
+            </div>
+            <div class="footer-links">
+                <div>
+                    <p>Masculino</p><a href="#grid">Casual</a><a href="#grid">Esporte</a><a href="#grid">Moderno</a><a
+                        href="#grid">Futurista</a>
+                </div>
+                <div>
+                    <p>Feminino</p><a href="#grid">Casual</a><a href="#grid">Esporte</a><a href="#grid">Moderno</a><a
+                        href="#grid">Futurista</a>
+                </div>
+                <div>
+                    <p>Outlet</p><a href="#grid">Masculino</a><a href="#grid">Feminino</a>
+                </div>
+                <div>
+                    <p>Nossas lojas</p><a href="#lojas">Loja física</a><a href="#lojas">Pelo online</a>
+                </div>
+                <div>
+                    <p>Sobre</p><a href="#sobre">Quem somos</a><a href="#sobre">Missão</a>
+                </div>
+            </div>
+            <div class="footer-bottom">Copyright. All Rights Reserved.</div>
+        </footer>
+    </div>
+</body>
+
+</html>
