@@ -1,0 +1,57 @@
+/* Componente: newsletter, links institucionais e copyright do rodapé. */
+.site-footer {
+    display: grid;
+    grid-template-columns: 1.2fr 3fr;
+    gap: 32px;
+    margin-top: 14px;
+    padding: 24px 32px 14px;
+    background: var(--footer);
+    color: #fff;
+}
+
+.footer-links {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 16px;
+}
+
+.footer-links p {
+    margin: 0 0 10px;
+    font-size: 11px;
+}
+
+.footer-links a {
+    display: block;
+    margin: 0 0 7px;
+    color: #eee;
+    font-family: var(--mono);
+    font-size: 10px;
+}
+
+.footer-bottom {
+    grid-column: 1 / -1;
+    border-top: 1px solid rgba(255, 255, 255, .25);
+    padding-top: 11px;
+    font-family: var(--mono);
+    font-size: 9px;
+    text-align: center;
+}
+
+@media (max-width: 720px) {
+    .site-footer {
+        display: block;
+        padding: 16px 1rem 9px;
+    }
+
+    .footer-links {
+        gap: 7px;
+    }
+
+    .footer-links p {
+        font-size: 8px;
+    }
+
+    .footer-links a {
+        font-size: 7px;
+    }
+}

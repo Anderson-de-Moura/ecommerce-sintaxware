@@ -1,0 +1,60 @@
+/* Componente: grade e organização dos cartões de produto. */
+.catalog-grid {
+    display: grid;
+    grid-template-columns: 1.35fr 1.35fr .64fr .64fr;
+    grid-template-rows: 190px 190px;
+    gap: 12px;
+    margin-top: 28px;
+}
+
+.catalog-featured {
+    grid-row: span 2;
+}
+
+.catalog-wide {
+    grid-column: 2 / span 2;
+}
+
+.catalog-tall {
+    grid-column: 4;
+    grid-row: 1 / span 2;
+}
+
+.catalog-small {
+    grid-column: 2;
+    grid-row: 2;
+}
+
+.catalog-medium {
+    grid-column: 3;
+    grid-row: 2;
+}
+
+.catalog-last {
+    display: none;
+}
+
+@media (max-width: 720px) {
+    .catalog-grid {
+        grid-template-columns: 1.25fr 1.25fr .8fr;
+        grid-template-rows: 135px 135px;
+        gap: 8px;
+        margin-top: 15px;
+    }
+
+    .catalog-wide {
+        grid-column: 2 / span 2;
+    }
+
+    .catalog-tall {
+        grid-column: 3;
+    }
+
+    .catalog-small {
+        grid-column: 2;
+    }
+
+    .catalog-medium {
+        grid-column: 3;
+    }
+}

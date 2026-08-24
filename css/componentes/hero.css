@@ -1,0 +1,91 @@
+/* Componente: imagem principal, chamada promocional e ações do hero. */
+.hero {
+    position: relative;
+    height: 500px;
+    overflow: hidden;
+    border-radius: 13px;
+}
+
+.hero-image {
+    position: absolute;
+    inset: 0;
+    background-position: center 35%;
+    background-size: cover;
+    background-image: linear-gradient(90deg, rgba(7, 18, 9, .02), rgba(7, 15, 11, .34)), url('../../images/banner/banner.jpg');
+}
+
+.hero-copy {
+    position: absolute;
+    top: 38%;
+    right: 13%;
+    color: #fff;
+    text-align: center;
+    text-shadow: 0 1px 8px rgba(0, 0, 0, .35);
+}
+
+.hero-copy p {
+    font-size: 16px;
+    margin: 0 0 6px;
+}
+
+.hero-copy strong {
+    display: block;
+    font-family: var(--mono);
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+.hero-copy div {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.hero-copy a {
+    padding: 11px 20px;
+    border: 1px solid #fff;
+    border-radius: 999px;
+    font-size: 13px;
+    text-shadow: none;
+}
+
+.hero-copy a:last-child {
+    background: #fff;
+    color: #6334d6;
+}
+
+@media (max-width: 720px) {
+    .hero {
+        height: 340px;
+        border-radius: 9px;
+    }
+
+    .hero-image {
+        background-position: 38% center;
+    }
+
+    .hero-copy {
+        top: 40%;
+        right: 7%;
+    }
+
+    .hero-copy p {
+        font-size: 10px;
+    }
+
+    .hero-copy strong {
+        font-size: 9px;
+    }
+
+    .hero-copy div {
+        gap: 7px;
+        margin-top: 14px;
+    }
+
+    .hero-copy a {
+        padding: 6px 11px;
+        font-size: 8px;
+    }
+}

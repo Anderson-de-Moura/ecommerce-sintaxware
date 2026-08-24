@@ -1,0 +1,38 @@
+/* Componente: formulário de inscrição e comunicação da newsletter. */
+.footer-newsletter {
+    font-family: var(--mono);
+    font-size: 10px;
+}
+
+.footer-newsletter form {
+    width: 180px;
+    margin: 9px 0 23px;
+}
+
+.footer-newsletter input {
+    width: 100%;
+    height: 22px;
+    border: 0;
+    border-radius: 13px;
+    padding: 0 10px;
+    font-size: 10px;
+}
+
+.footer-newsletter p {
+    margin: 0 0 9px;
+}
+
+.socials {
+    display: flex;
+    gap: 10px;
+}
+
+.socials a {
+    font-size: 16px;
+}
+
+@media (max-width: 720px) {
+    .footer-newsletter {
+        margin-bottom: 17px;
+    }
+}

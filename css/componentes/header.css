@@ -1,0 +1,94 @@
+/* Componente: menu, logo, navegação e ações do cabeçalho. */
+.site-header {
+    position: absolute;
+    z-index: 2;
+    top: 14px;
+    left: 13px;
+    right: 13px;
+    height: 72px;
+    padding: 10px 20px;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, .97);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    display: block;
+    flex: 0 0 134px;
+    width: 134px;
+    height: 32px;
+}
+
+.logo img {
+    width: 134px;
+    height: 32px;
+    object-fit: contain;
+}
+
+.logo span {
+    color: #712ee4;
+    font-weight: 400;
+}
+
+.main-nav {
+    display: flex;
+    gap: 35px;
+    margin-left: 100px;
+}
+
+.main-nav a,
+.header-actions a {
+    font-size: 13px;
+}
+
+.nav-sale {
+    color: #6334d6;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 19px;
+    margin-left: auto;
+}
+
+.header-actions img {
+    width: 16px;
+    height: 16px;
+}
+
+@media (max-width: 720px) {
+    .site-header {
+        top: 20px;
+        left: 18px;
+        right: 18px;
+        height: 40px;
+        padding: 0 12px;
+        border-radius: 10px;
+    }
+
+    .logo {
+        font-size: 12px;
+    }
+
+    .main-nav {
+        gap: 9px;
+        margin-left: 0;
+    }
+
+    .main-nav a,
+    .header-actions a {
+        font-size: 7px;
+    }
+
+    .header-actions {
+        gap: 8px;
+    }
+
+    .header-actions img {
+        width: 11px;
+        height: 11px;
+    }
+}
